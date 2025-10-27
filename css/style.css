@@ -1,0 +1,13 @@
+.navbar-bordered {
+  border-top: 3px solid black;
+  border-bottom: 3px solid black;
+}
+.colour-chicken {
+  background-color: #fcebb0;
+}
+.colour-beef {
+  background-color: #b76757;
+}
+.colour-sushi {
+  background-color: #d0f0f7;
+}

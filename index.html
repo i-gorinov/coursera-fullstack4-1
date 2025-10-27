@@ -1,67 +1,110 @@
 <!DOCTYPE html>
+<!-- Declares the document type as HTML5 -->
 <html lang="en">
   <head>
+    <!-- Sets character encoding for proper text rendering -->
     <meta charset="utf-8" />
+    <!-- Ensures responsive layout on mobile devices -->
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Assignment Solution for Module 3</title>
+
+    <!-- Bootstrap 5 CSS for responsive layout and components -->
     <link
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
       rel="stylesheet"
       integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
       crossorigin="anonymous"
     />
-    <style>
-      .navbar-bordered {
-        border-top: 3px solid black;
-        border-bottom: 3px solid black;
-      }
-    </style>
+
+    <!-- Custom stylesheet for additional styling -->
+    <link rel="stylesheet" href="css/style.css" />
   </head>
+
   <body>
     <header>
+      <!-- Responsive navbar with light background and padding -->
       <nav
-        class="navbar navbar-expand-lg bg-body-secondary p-1 navbar-bordered"
+        class="navbar navbar-expand-sm bg-body-secondary p-1 navbar-bordered"
       >
-        <h1 class="navbar-brand ps-3">Food, LLC</h1>
+        <!-- Brand name with left padding and larger font size -->
+        <h1 class="navbar-brand ps-3 fs-3">Food, LLC</h1>
+
+        <!-- Hamburger menu button for collapsed view -->
+        <button
+          type="button"
+          class="navbar-toggler"
+          data-bs-toggle="collapse"
+          data-bs-target="#myNavbar"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Collapsible menu container, full width, centered text, large font -->
+        <div
+          class="collapse navbar-collapse w-100 text-center fs-3"
+          id="myNavbar"
+        >
+          <!-- Menu items only visible on small screens (collapsed view) -->
+          <ul class="navbar-nav d-sm-none">
+            <!-- Chicken menu item with top border, custom background, and margin -->
+            <li
+              class="nav-item border-top border-dark colour-chicken border-3 mt-1"
+            >
+              <a class="nav-link" href="#">Chicken</a>
+            </li>
+            <!-- Beef menu item with top border and custom background -->
+            <li class="nav-item border-top border-dark colour-beef">
+              <a class="nav-link" href="#">Beef</a>
+            </li>
+            <!-- Sushi menu item with top border and custom background -->
+            <li class="nav-item border-top border-dark colour-sushi">
+              <a class="nav-link" href="#">Sushi</a>
+            </li>
+          </ul>
+        </div>
       </nav>
     </header>
 
     <main class="container px-0">
+      <!-- Section heading for the menu -->
       <h2 class="text-center mb-3">Our Menu</h2>
 
+      <!-- Chicken section with full width, light background, padding, and margin -->
       <section class="d-flex flex-column w-100 bg-body-secondary p-4 mb-4">
         <h3 class="text-center">Chicken</h3>
         <p>
-          Lorem ipsum dolor sit, amet consectetur adipisicing elit. Eveniet qui
-          nisi beatae necessitatibus optio adipisci? Assumenda quod nulla,
-          soluta, accusamus inventore officia temporibus iste aliquid odit eaque
-          modi nesciunt et.
+          Grilled to perfection and seasoned like it&apos;s auditioning for
+          MasterChef. Comes with a whisper of rosemary and a smug sense of
+          superiority over boiled poultry.
         </p>
       </section>
 
+      <!-- Beef section with centered layout and styling -->
       <section
         class="d-flex flex-column align-items-center bg-body-secondary p-4 mb-4"
       >
         <h3>Beef</h3>
         <p>
-          Lorem ipsum dolor sit, amet consectetur adipisicing elit. Eveniet qui
-          nisi beatae necessitatibus optio adipisci? Assumenda quod nulla,
-          soluta, accusamus inventore officia temporibus iste aliquid odit eaque
-          modi nesciunt et.
+          Slow-cooked until it&apos;s softer than your last breakup. Rich, bold,
+          and unapologetically carnivorous—this beef doesn&apos;t do tofu
+          diplomacy.
         </p>
       </section>
+
+      <!-- Sushi section with similar styling to beef -->
       <section
         class="d-flex flex-column align-items-center bg-body-secondary p-4 mb-4"
       >
         <h3>Sushi</h3>
         <p>
-          Lorem ipsum dolor sit, amet consectetur adipisicing elit. Eveniet qui
-          nisi beatae necessitatibus optio adipisci? Assumenda quod nulla,
-          soluta, accusamus inventore officia temporibus iste aliquid odit eaque
-          modi nesciunt et.
+          Fresh, delicate, and rolled tighter than your deadlines. It&apos;s the
+          only dish that arrives dressed better than you and still insists on
+          being eaten raw.
         </p>
       </section>
     </main>
+
+    <!-- Bootstrap JS bundle for interactive components like collapse -->
     <script
       src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
       integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
